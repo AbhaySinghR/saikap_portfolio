@@ -71,6 +71,25 @@
       color: var(--muted);
     }
 
+    .learning-profiles {
+      margin-bottom: 2.5rem;
+    }
+
+    .learning-profiles .profile-link {
+      align-items: center;
+    }
+
+    .learning-profiles .platform {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      min-width: 140px;
+    }
+
+    .learning-profiles .handle {
+      color: var(--link);
+    }
+
     .badge.expired {
       color: #999;
       border-color: #ddd;
@@ -95,6 +114,23 @@
   <section id="certifications">
     <h2>Certifications</h2>
 
+    <!-- Learning Profiles -->
+    <div class="cert-section-title">Learning Profiles</div>
+    <div class="profiles learning-profiles">
+      <div class="profile-link">
+        <span class="platform"><img class="cert-icon" src="Icons/Microsoft_logo.svg.png" alt="Microsoft" />MSFT Org</span>
+        <a class="handle" href="https://learn.microsoft.com/en-us/users/abhaysinghmaqsoftware-5958/transcript/dqlpnh4jm1q5e5o" target="_blank">View Learning Profile &rarr;</a>
+      </div>
+      <div class="profile-link">
+        <span class="platform"><img class="cert-icon" src="Icons/Microsoft_logo.svg.png" alt="Microsoft" />MSFT Self</span>
+        <a class="handle" href="https://learn.microsoft.com/en-us/users/abhaysingh-7717/transcript/71k2ecewm2328y5" target="_blank">View Learning Profile &rarr;</a>
+      </div>
+      <div class="profile-link">
+        <span class="platform"><img class="cert-icon" src="Icons/databricks.png" alt="Databricks" />Databricks</span>
+        <a class="handle" href="https://credentials.databricks.com/profile/abhaysingh75211/wallet" target="_blank">View Learning Profile &rarr;</a>
+      </div>
+    </div>
+
     <!-- Active Certifications -->
     <div class="cert-section-title">Active Certifications</div>
     <table class="cert-table">
@@ -106,6 +142,16 @@
         </tr>
       </thead>
       <tbody>
+        <tr>
+          <td><span class="cert-name"><img class="cert-icon" src="Icons/databricks.png" alt="Databricks" />Databricks Certified Associate Developer for Apache Spark</span></td>
+          <td>198197183</td>
+          <td>Oct 2026</td>
+        </tr>
+        <tr>
+          <td><span class="cert-name"><img class="cert-icon" src="Icons/github.png" alt="GitHub" />GitHub Copilot</span></td>
+          <td>6E2FAI-4B8387</td>
+          <td>Oct 2026</td>
+        </tr>
         <tr>
           <td><span class="cert-name"><img class="cert-icon" src="Icons/Microsoft_logo.svg.png" alt="Microsoft" />Microsoft Certified: Fabric Analytics Engineer Associate</span></td>
           <td>BF8499-921ADD</td>
